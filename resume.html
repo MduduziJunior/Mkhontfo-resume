@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mkhontfo Mduduzi Junior - Resume</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #eef4ff, #dfe9f7);
+      color: #222;
+      padding: 30px;
+    }
+
+    .resume {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .header {
+      background: #1f4e79;
+      color: white;
+      padding: 35px 30px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .header p {
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+    }
+
+    .left,
+    .right {
+      padding: 28px;
+    }
+
+    .left {
+      background: #f7faff;
+      border-right: 1px solid #e3ebf5;
+    }
+
+    h2 {
+      color: #1f4e79;
+      margin-bottom: 12px;
+      font-size: 1.15rem;
+      border-bottom: 2px solid #1f4e79;
+      display: inline-block;
+      padding-bottom: 4px;
+    }
+
+    section {
+      margin-bottom: 28px;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+
+    .info p,
+    .right p {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    .skill {
+      margin-bottom: 12px;
+    }
+
+    .skill-name {
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .bar {
+      width: 100%;
+      height: 10px;
+      background: #d9e6f2;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      width: 0;
+      background: #1f4e79;
+      border-radius: 30px;
+      transition: width 1.2s ease-in-out;
+    }
+
+    .job {
+      margin-bottom: 18px;
+    }
+
+    .job h3 {
+      font-size: 1rem;
+      color: #333;
+      margin-bottom: 4px;
+    }
+
+    .job span {
+      font-size: 0.9rem;
+      color: #666;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .btn-container {
+      text-align: center;
+      padding: 0 28px 30px;
+    }
+
+    button {
+      background: #1f4e79;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #163a59;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .left {
+        border-right: none;
+        border-bottom: 1px solid #e3ebf5;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <div class="header">
+      <h1>Mkhontfo Mduduzi Junior</h1>
+      <p>Student ID: 114035131</p>
+      <p>Student Resume Portfolio</p>
+    </div>
+
+    <div class="content">
+      <div class="left">
+        <section class="info">
+          <h2>Contact</h2>
+          <p><strong>Name:</strong> Mkhontfo Mduduzi Junior</p>
+          <p><strong>Student ID:</strong> 114035131</p>
+          <p><strong>Email:</strong> 114035131@liveasia.asia.edu.tw</p>
+          <p><strong>Phone:</strong> +886 970 377 860</p>
+          <p><strong>Location:</strong> Taichung, Taiwan</p>
+        </section>
+
+        <section>
+          <h2>Skills</h2>
+          <div class="skill">
+            <div class="skill-name">HTML</div>
+            <div class="bar"><div class="fill" data-width="90%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">CSS</div>
+            <div class="bar"><div class="fill" data-width="85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">JavaScript</div>
+            <div class="bar"><div class="fill" data-width="75%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-name">Communication</div>
+            <div class="bar"><div class="fill" data-width="88%"></div></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Languages</h2>
+          <ul>
+            <li>English</li>
+            <li>SiSwati</li>
+            <li>Mandarin (Learning)</li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="right">
+        <section>
+          <h2>Profile</h2>
+          <p>
+            Motivated and ambitious student with a strong interest in business,
+            finance, entrepreneurship, and technology. Passionate about building
+            professional skills, solving problems, and contributing to academic
+            and real-world projects.
+          </p>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="job">
+            <h3>Asia University, Taiwan</h3>
+            <span>Bachelor's Degree (Current Student)</span>
+            <p>
+              Currently pursuing undergraduate studies with a focus on Finance,
+              Business, and Technology-related courses. Actively engaged in
+              academic projects, presentations, and practical learning including
+              problem-solving, innovation, and digital skills development.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Experience</h2>
+          <div class="job">
+            <h3>Student Projects</h3>
+            <span>Academic & Personal Development</span>
+            <p>
+              Worked on class assignments, presentations, research tasks, and personal
+              projects involving business planning, digital tools, and problem-solving.
+            </p>
+          </div>
+          <div class="job">
+            <h3>Leadership & Initiative</h3>
+            <span>Self-Driven Activities</span>
+            <p>
+              Demonstrated initiative in organizing goals, learning new systems,
+              and exploring entrepreneurial and financial opportunities.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Interests</h2>
+          <ul>
+            <li>Business and Entrepreneurship</li>
+            <li>Finance and Investment</li>
+            <li>Technology and Web Development</li>
+            <li>Personal Growth and Leadership</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="btn-container">
+      <button onclick="showMessage()">Click for Resume Highlight</button>
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      alert("Mkhontfo Mduduzi Junior is a motivated student with strong potential in business, technology, and leadership.");
+    }
+
+    const fills = document.querySelectorAll('.fill');
+    window.addEventListener('load', () => {
+      fills.forEach(fill => {
+        fill.style.width = fill.getAttribute('data-width');
+      });
+    });
+  </script>
+</body>
+</html>
